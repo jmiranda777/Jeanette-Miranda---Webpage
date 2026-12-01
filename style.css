@@ -46,7 +46,7 @@ body {
 }
 
 /* Adds a border and sets box sizingf for the header, naviation, and main sections */
-header, aside, main {
+header, aside, nav, main {
     border: 1px solid black; /* Adds black border around each section */
     box-sizing: border-box; /* Includes the border and padding in the total width of the elements */
 }
@@ -64,10 +64,11 @@ header {
 #midcontain {
     width: 100%;
     clear:both;
+    display:flow-root;
 }
 
 /* Styles the navigation section */
-aside {
+aside, nav {
     background-color: var(--nav-color); /* Sets the navigation background to white */
     padding: 15px; /* Adds space inside the navigation area */
     width: 25%; /* Makes the navigation section 25% of the container width */
@@ -76,7 +77,7 @@ aside {
 }
 
 /* Styles the links inside the navigation section */
-aside a {
+aside a, nav a {
     color: var(--link-color); /* Sets the link color to blue-purple */
 }
 
@@ -130,3 +131,102 @@ h2 {
 #theme_toggler:hover {
     opacity: 0.8; /* Reduces the opacity of the button when hovered over */
 }
+
+/* Styles the post cards */
+.post-card {
+    background-color: var(--nav-color);
+    border: 1px solid #c4b5fd;
+    border-radius: 8px;
+    padding: 18px;
+    margin: 18px 0;
+}
+
+/* Styles the h2 heading inside the post card */
+.post-card h2 {
+    margin-top: 0;
+}
+
+/* Styles the author of the post */
+.post-author {
+    font-size: 0.9em;
+    color: var(--text-color);
+    opacity:0.8;
+}
+
+/* Styles the form used to create or edit posts */
+.post-form {
+    max-width: 650px;
+}
+
+/* Styles the labels inside the post form */
+.post-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Styles the input fields and textareas inside the post form */
+.post-form input,
+.post-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9ca3af;
+    border-radius: 5px;
+    font: inherit;
+}
+
+/* Styles the buttons inside the post form, delete buttons, and action links */
+.post-form button,
+.delete-button,
+.action-link {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 5px;
+    background-color: var(--header-color);
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+/* Styles the delete button */
+.delete-button {
+    background-color: #b91c1c;
+    margin-left: 8px;
+}
+
+/* Styles the inline form */
+.inline-form {
+    display: inline;
+}
+
+/* Media query for screens with a maximum width of 700px */
+@media (max-width: 700px) {
+    #container { width: 96%;}
+    aside, nav {
+        float: none;
+        width: 100%;
+        min-height: auto;
+        box-sizing: border-box;
+    }
+    main {
+        float: none;
+        width: 100%;
+        min-height: auto;
+    }
+}
+
+/* Styles the image inside the main content */
+main img {
+    float: left;
+    max-width: 50%;
+    height: auto;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+/* Styles the post cards */
+.post-card { overflow-wrap: anywhere; }
+.post-form input, .post-form textarea { margin-bottom: 12px; }   

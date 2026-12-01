@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- This is the create-post.html page for the Concert Guide website. It allows users to create a new concert post by filling out a form with details about the concert they attended. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1">
+    <title>Create a Concert Post - Concert Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+
+        <header>
+            <h1>Jeanette's Concert Guide</h1>
+            <h2>Create a Concert Post</h2>
+        </header>
+
+        <div id="midcontain">
+
+            <aside>
+                <h2>Navigation</h2>
+                <a href="/index.html">Home</a><br>
+                <a href="/about.html">About</a><br>
+                <a href="/prepartion.html">Preparation</a><br>
+                <a href="/experiences.html">Experiences</a><br>
+                <a href="/community-experiences.html">Community Experiences</a><br>
+                <a href="/profile">My Profile</a><br>
+                <a href="/logout">Logout</a><br>
+            </aside>
+
+            <main>
+                <h2>Share Your Concert Experience</h2>
+
+                <p> 
+                    Fill out the information below
+                    to add your concert to the website.
+                </p>
+
+                <form action="create-post" method="POST" class="post-form">
+
+                    <label for="artist">Artist Name </label>
+                    <input
+                        type="text"
+                        id="artist"
+                        name="artist"
+                        maxlength="255"
+                        required
+                    >
+
+                    <label for="venue">Venue </label>
+                    <input
+                        type="text"
+                        id="venue"
+                        name="venue"
+                        maxlength="255"
+                    >
+
+                    <label for="concert_date">Concert Date </label>
+                    <input
+                        type="date"
+                        id="concert_date"
+                        name="concert_date"
+                    >
+
+                    <label for="city">City </label>
+                    <input
+                        type="text"
+                        id="city"
+                        name="city"
+                        maxlength="255"
+                    >
+
+                    <label for="description">Your experience</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="6"
+                        maxlength="5000"
+                        placeholder="Tell us what made this concert special~"
+                    ></textarea>
+
+                    <button type="submit">
+                        Publish Concert Post
+                    </button>
+
+                    <a href="/experiences.html">Cancel</a>
+                
+                </form>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
